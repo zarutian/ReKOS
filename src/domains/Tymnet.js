@@ -1,34 +1,7 @@
 import { src as zeForth } from "../zeForth_stripped.js";
 
 const src = zeForth.concat(`
-  # .org __domain_start
-
-  # - todo: move this section to apropos file
-  : RK_CTB_base
-  .dhw (LIT_32bit)
-  .dw  0x0000FC00
-  .dhw EXIT
-  
-  : RK_CTB_common
-  .dhw RK_CTB_base R> H@ + EXIT
-
-  : RK_CTB_GR0
-  .dhw RK_CTB_common 0x0000
-  : RK_CTB_GR1
-  .dhw RK_CTB_common 0x0004
-  : RK_CTB_GR2
-  .dhw RK_CTB_common 0x0008
-  : RK_CTB_GR3
-  .dhw RK_CTB_common 0x000C
-  : RK_CTB_FR2
-  .dhw RK_CTB_common 0x0010
-  : RK_CTB_GR4
-  .dhw RK_CTB_common 0x0018
-  : RK_CTB_GR5
-  .dhw RK_CTB_common 0x001C
-  
-
-  # -
+  # .org __domain_start   
   
   # todo: setup the Call Transfer Block
 
