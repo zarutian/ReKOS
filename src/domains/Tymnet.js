@@ -13,6 +13,8 @@ const src = zeForth.concat(`
   #  1. get three nodes from SpaceBank and construct a domain
   #  2. save SpaceBank and Meter to apropos domain keyslots
   #  3. save send_base_a_packet  to apropos domain keyslot
+
+  # assume send_base_a_packet is in keyslot 0xD (? spefic slot tbd ?)
   
 `);
 
